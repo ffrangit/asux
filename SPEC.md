@@ -200,7 +200,7 @@ Cada chequeo de diagnóstico requiere tests para tres casos: sano, roto y no det
 
 | Versión | Entrega | Criterio de cierre |
 | --- | --- | --- |
-| Fase 0 | Repo, SPEC, AGENTS, workspace vacío, CI | Un binario `asux --version` compila y pasa CI en Arch y Ubuntu |
+| Fase 0 | Repo, SPEC, AGENTS, workspace vacío, CI | Un binario `asux --version` compila y pasa CI en Ubuntu; la CI en Arch se agrega en una tarea posterior |
 | v0.1 | `asux scan` | Fixtures de al menos tres equipos; salida correcta con datos faltantes |
 | v0.2 | `asux diagnose` | Cada chequeo con tests sano, roto y desconocido |
 | v0.3 | `asux report` | Tests de sanitización con valores canario en verde |

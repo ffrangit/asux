@@ -1,0 +1,23 @@
+[package]
+name = "asux-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[[bin]]
+name = "asux"
+path = "src/main.rs"
+
+[dependencies]
+asux-core = { path = "../asux-core" }
+asux-detect = { path = "../asux-detect" }
+asux-diagnose = { path = "../asux-diagnose" }
+asux-report = { path = "../asux-report" }
+asux-knowledge = { path = "../asux-knowledge" }
+clap = { version = "4", features = ["derive"] }

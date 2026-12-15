@@ -1,0 +1,15 @@
+[package]
+name = "asux-diagnose"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+asux-core = { path = "../asux-core" }
+asux-detect = { path = "../asux-detect" }
